@@ -14,11 +14,11 @@ x install convco
 
 ## Code insight
 
-Total: **8,807** lines of code across **42** files in the top 5 languages.
+Total: **8,813** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,614 | 54 | 1,034 | 33 |
+| Rust | 8,620 | 54 | 1,034 | 33 |
 | Dockerfile | 67 | 3 | 0 | 1 |
 | Toml | 59 | 0 | 5 | 2 |
 | Hcl | 34 | 11 | 2 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.7.2` (2026-09-03)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-11-28
 - **Assets in release**: 16
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 235 · **Open PRs**: 1 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 417
+- **Releases**: 36 · **Merged PRs**: 236 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 418
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 11 | 1 | 0 | 0 | 12 |
-| last60d | 2026-09-29 | 0 | 12 | 1 | 0 | 0 | 13 |
-| 90d | 2026-08-30 | 1 | 18 | 1 | 2 | 0 | 21 |
-| last180d | 2026-06-01 | 3 | 44 | 1 | 4 | 0 | 57 |
-| 360d | 2025-12-03 | 5 | 58 | 1 | 8 | 0 | 76 |
-| last720d | 2024-12-08 | 6 | 94 | 1 | 19 | 0 | 116 |
+| 30d | 2026-10-30 | 0 | 12 | 0 | 0 | 0 | 7 |
+| last60d | 2026-09-30 | 0 | 13 | 0 | 0 | 0 | 14 |
+| 90d | 2026-08-31 | 1 | 18 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-02 | 3 | 45 | 0 | 4 | 0 | 58 |
+| 360d | 2025-12-04 | 5 | 59 | 0 | 8 | 0 | 77 |
+| last720d | 2024-12-09 | 6 | 95 | 0 | 18 | 0 | 117 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:30:25Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:02:31Z._
