@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.7.2` (2026-09-03)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 335 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 24
+- **Stars**: 337 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 236 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 418
+- **Releases**: 36 · **Merged PRs**: 241 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 423
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 12 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-01 | 0 | 13 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-01 | 1 | 18 | 0 | 0 | 0 | 19 |
-| last180d | 2026-06-03 | 3 | 45 | 0 | 4 | 0 | 58 |
-| 360d | 2025-12-05 | 5 | 59 | 0 | 8 | 0 | 77 |
-| last720d | 2024-12-10 | 6 | 95 | 0 | 18 | 0 | 117 |
+| 30d | 2026-11-01 | 0 | 17 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-02 | 0 | 18 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-02 | 1 | 23 | 0 | 0 | 0 | 24 |
+| last180d | 2026-06-04 | 3 | 50 | 0 | 4 | 0 | 63 |
+| 360d | 2025-12-06 | 5 | 64 | 0 | 8 | 0 | 82 |
+| last720d | 2024-12-11 | 6 | 100 | 0 | 18 | 0 | 122 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:59:28Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:44:20Z._
