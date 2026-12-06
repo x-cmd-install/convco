@@ -1,3 +1,46 @@
+- repo: nix_stable_25_05
+  srcname: convco
+  visiblename: convco
+  version: 0.6.1
+  origversion: null
+  status: outdated
+  summary: Conventional commit cli
+  maintainers:
+    - operator+nix@hoverbear.org
+    - christina@cafkafk.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: convco
+  visiblename: convco
+  version: 0.6.1
+  origversion: null
+  status: outdated
+  summary: Conventional commit cli
+  maintainers:
+    - operator+nix@hoverbear.org
+    - christina@cafkafk.com
+  licenses:
+    - MIT
+- repo: homebrew
+  srcname: convco
+  visiblename: convco
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Conventional commits, changelog, versioning, validation
+- repo: nix_stable_24_05
+  srcname: convco
+  visiblename: convco
+  version: 0.5.1
+  origversion: null
+  status: outdated
+  summary: A Conventional commit cli
+  maintainers:
+    - operator+nix@hoverbear.org
+    - christina@cafkafk.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: convco
   binname: convco
@@ -41,50 +84,7 @@
   origversion: null
   status: newest
   summary: Conventional commits, changelog, versioning, validation
-- repo: homebrew
-  srcname: convco
-  visiblename: convco
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Conventional commits, changelog, versioning, validation
-- repo: nix_stable_24_05
-  srcname: convco
-  visiblename: convco
-  version: 0.5.1
-  origversion: null
-  status: outdated
-  summary: A Conventional commit cli
-  maintainers:
-    - operator+nix@hoverbear.org
-    - christina@cafkafk.com
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
-  srcname: convco
-  visiblename: convco
-  version: 0.6.1
-  origversion: null
-  status: outdated
-  summary: Conventional commit cli
-  maintainers:
-    - operator+nix@hoverbear.org
-    - christina@cafkafk.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: convco
-  visiblename: convco
-  version: 0.6.1
-  origversion: null
-  status: outdated
-  summary: Conventional commit cli
-  maintainers:
-    - operator+nix@hoverbear.org
-    - christina@cafkafk.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
   srcname: convco
   visiblename: convco
   version: 0.6.1
@@ -102,6 +102,18 @@
   version: 0.6.3
   origversion: null
   status: outdated
+  summary: Conventional commit cli
+  maintainers:
+    - operator+nix@hoverbear.org
+    - christina@cafkafk.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: convco
+  visiblename: convco
+  version: 0.7.2
+  origversion: null
+  status: newest
   summary: Conventional commit cli
   maintainers:
     - operator+nix@hoverbear.org
