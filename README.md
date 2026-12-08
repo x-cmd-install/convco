@@ -30,7 +30,7 @@ Overall score: **4.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 2/10 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.7.2` (2026-09-03)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-07
 - **Assets in release**: 16
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 241 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 423
+- **Releases**: 36 · **Merged PRs**: 245 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 0 · **Commits**: 427
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 12 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 18 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 23 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 3 | 50 | 0 | 4 | 0 | 0 |
-| 360d | 2025-12-11 | 5 | 64 | 0 | 8 | 0 | 0 |
-| last720d | 2024-12-16 | 6 | 100 | 0 | 18 | 0 | 122 |
+| 30d | 2026-11-08 | 0 | 16 | 0 | 0 | 0 | 15 |
+| last60d | 2026-10-09 | 0 | 22 | 0 | 0 | 0 | 23 |
+| 90d | 2026-09-09 | 0 | 27 | 0 | 0 | 0 | 28 |
+| last180d | 2026-06-11 | 3 | 54 | 0 | 4 | 0 | 63 |
+| 360d | 2025-12-13 | 5 | 68 | 0 | 8 | 0 | 86 |
+| last720d | 2024-12-18 | 6 | 104 | 0 | 18 | 0 | 126 |
 
 ## Release assets
 
@@ -86,15 +86,6 @@ Lowest-scoring checks:
 | [convco-x86_64-unknown-linux-musl.tar.gz](https://github.com/convco/convco/releases/download/v0.7.2/convco-x86_64-unknown-linux-musl.tar.gz) | 2.6 MiB | `native/linux/x64/musl` |
 | [convco-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/convco/convco/releases/download/v0.7.2/convco-x86_64-unknown-linux-musl.tar.gz.sha256) | 111 B | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/convco). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.7.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `convco` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +95,4 @@ Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:02:15Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:23:16Z._

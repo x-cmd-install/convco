@@ -30,7 +30,7 @@ x install convco
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 2/10 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,7 +43,7 @@ x install convco
 ## 发布
 
 - **最新版本**: `v0.7.2` (2026-09-03)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 16 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install convco
 
 ## 累计统计
 
-- **发布数**: 36 · **已合并 PR**: 241 · **开放 PR**: 0 · **已关闭 issue**: 111 · **开放 issue**: 0 · **提交数**: 423
+- **发布数**: 36 · **已合并 PR**: 245 · **开放 PR**: 0 · **已关闭 issue**: 111 · **开放 issue**: 0 · **提交数**: 427
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 12 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 18 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 23 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 3 | 50 | 0 | 4 | 0 | 0 |
-| 360d | 2025-12-11 | 5 | 64 | 0 | 8 | 0 | 0 |
-| last720d | 2024-12-16 | 6 | 100 | 0 | 18 | 0 | 122 |
+| 30d | 2026-11-08 | 0 | 16 | 0 | 0 | 0 | 15 |
+| last60d | 2026-10-09 | 0 | 22 | 0 | 0 | 0 | 23 |
+| 90d | 2026-09-09 | 0 | 27 | 0 | 0 | 0 | 28 |
+| last180d | 2026-06-11 | 3 | 54 | 0 | 4 | 0 | 63 |
+| 360d | 2025-12-13 | 5 | 68 | 0 | 8 | 0 | 86 |
+| last720d | 2024-12-18 | 6 | 104 | 0 | 18 | 0 | 126 |
 
 ## Release 资产
 
@@ -86,15 +86,6 @@ x install convco
 | [convco-x86_64-unknown-linux-musl.tar.gz](https://github.com/convco/convco/releases/download/v0.7.2/convco-x86_64-unknown-linux-musl.tar.gz) | 2.6 MiB | `native/linux/x64/musl` |
 | [convco-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/convco/convco/releases/download/v0.7.2/convco-x86_64-unknown-linux-musl.tar.gz.sha256) | 111 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/convco) 上共有 **12** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.7.2` | ✅ latest |
-
 ## 改进这些数据
 
 convco 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `convco` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +95,4 @@ convco 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:02:16Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:23:17Z._
