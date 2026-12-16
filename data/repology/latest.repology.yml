@@ -1,4 +1,4 @@
-- repo: nix_stable_25_05
+- repo: nix_stable_24_11
   srcname: convco
   visiblename: convco
   version: 0.6.1
@@ -10,7 +10,7 @@
     - christina@cafkafk.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_25_05
   srcname: convco
   visiblename: convco
   version: 0.6.1
@@ -70,7 +70,7 @@
   binname: convco
   visiblename: devel/convco
   version: 0.7.2
-  origversion: 0.7.2_2
+  origversion: 0.7.2_3
   status: newest
   summary: Conventional commit CLI
   maintainers:
@@ -84,7 +84,7 @@
   origversion: null
   status: newest
   summary: Conventional commits, changelog, versioning, validation
-- repo: nix_stable_24_11
+- repo: nix_stable_25_11
   srcname: convco
   visiblename: convco
   version: 0.6.1
