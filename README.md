@@ -26,13 +26,13 @@ Total: **8,813** lines of code across **42** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 2/5 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 18 | 1 | 0 | 0 | 13 |
-| last60d | 2026-10-23 | 0 | 26 | 1 | 0 | 0 | 26 |
-| 90d | 2026-09-23 | 0 | 28 | 1 | 0 | 0 | 29 |
-| last180d | 2026-06-25 | 3 | 54 | 1 | 4 | 0 | 63 |
-| 360d | 2025-12-27 | 5 | 72 | 1 | 8 | 0 | 88 |
-| last720d | 2025-01-01 | 6 | 106 | 1 | 18 | 0 | 127 |
+| 30d | 2026-11-23 | 0 | 13 | 1 | 0 | 0 | 13 |
+| last60d | 2026-10-24 | 0 | 25 | 1 | 0 | 0 | 26 |
+| 90d | 2026-09-24 | 0 | 28 | 1 | 0 | 0 | 29 |
+| last180d | 2026-06-26 | 3 | 54 | 1 | 4 | 0 | 63 |
+| 360d | 2025-12-28 | 5 | 72 | 1 | 8 | 0 | 88 |
+| last720d | 2025-01-02 | 6 | 105 | 1 | 18 | 0 | 127 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:19Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:50:00Z._
