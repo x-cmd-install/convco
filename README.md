@@ -24,16 +24,6 @@ Total: **8,813** lines of code across **42** files in the top 5 languages.
 | Hcl | 34 | 11 | 2 | 1 |
 | Handlebars | 33 | 0 | 8 | 5 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.7 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
-
 ## Source
 
 - **Upstream**: <https://github.com/convco/convco>
@@ -58,12 +48,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 14 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-25 | 0 | 26 | 0 | 0 | 0 | 27 |
-| 90d | 2026-09-25 | 0 | 29 | 0 | 0 | 0 | 30 |
-| last180d | 2026-06-27 | 3 | 55 | 0 | 4 | 0 | 64 |
-| 360d | 2025-12-29 | 5 | 70 | 0 | 8 | 0 | 89 |
-| last720d | 2025-01-03 | 6 | 106 | 0 | 18 | 0 | 128 |
+| 30d | 2026-11-25 | 0 | 14 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-26 | 0 | 26 | 0 | 0 | 0 | 27 |
+| 90d | 2026-09-26 | 0 | 29 | 0 | 0 | 0 | 30 |
+| last180d | 2026-06-28 | 3 | 54 | 0 | 4 | 0 | 64 |
+| 360d | 2025-12-30 | 5 | 70 | 0 | 8 | 0 | 89 |
+| last720d | 2025-01-04 | 6 | 106 | 0 | 18 | 0 | 128 |
 
 ## Release assets
 
@@ -92,7 +82,7 @@ Reported by **14** distros on [repology.org](https://repology.org/project/convco
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `0.7.2` | ✅ latest |
 | Nix unstable | `0.7.2` | ✅ latest |
 
 ## Improve this data
@@ -104,4 +94,4 @@ Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:10:40Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:20:32Z._

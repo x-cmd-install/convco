@@ -24,16 +24,6 @@ x install convco
 | Hcl | 34 | 11 | 2 | 1 |
 | Handlebars | 33 | 0 | 8 | 5 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4.7 / 10**
-
-评分最低的几项:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/convco/convco>
@@ -58,12 +48,12 @@ x install convco
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 14 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-25 | 0 | 26 | 0 | 0 | 0 | 27 |
-| 90d | 2026-09-25 | 0 | 29 | 0 | 0 | 0 | 30 |
-| last180d | 2026-06-27 | 3 | 55 | 0 | 4 | 0 | 64 |
-| 360d | 2025-12-29 | 5 | 70 | 0 | 8 | 0 | 89 |
-| last720d | 2025-01-03 | 6 | 106 | 0 | 18 | 0 | 128 |
+| 30d | 2026-11-25 | 0 | 14 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-26 | 0 | 26 | 0 | 0 | 0 | 27 |
+| 90d | 2026-09-26 | 0 | 29 | 0 | 0 | 0 | 30 |
+| last180d | 2026-06-28 | 3 | 54 | 0 | 4 | 0 | 64 |
+| 360d | 2025-12-30 | 5 | 70 | 0 | 8 | 0 | 89 |
+| last720d | 2025-01-04 | 6 | 106 | 0 | 18 | 0 | 128 |
 
 ## Release 资产
 
@@ -92,7 +82,7 @@ x install convco
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `0.7.2` | ✅ latest |
 | Nix unstable | `0.7.2` | ✅ latest |
 
 ## 改进这些数据
@@ -104,4 +94,4 @@ convco 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:10:41Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:20:32Z._
