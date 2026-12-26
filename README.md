@@ -38,7 +38,7 @@ Total: **8,813** lines of code across **42** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 337 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 24
+- **Stars**: 338 · **Forks**: 32 · **Open issues**: 111 · **Contributors**: 24
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **8,813** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 14 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-26 | 0 | 26 | 0 | 0 | 0 | 27 |
-| 90d | 2026-09-26 | 0 | 29 | 0 | 0 | 0 | 30 |
-| last180d | 2026-06-28 | 3 | 54 | 0 | 4 | 0 | 64 |
-| 360d | 2025-12-30 | 5 | 70 | 0 | 8 | 0 | 89 |
-| last720d | 2025-01-04 | 6 | 106 | 0 | 18 | 0 | 128 |
+| 30d | 2026-11-26 | 0 | 14 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-27 | 0 | 26 | 0 | 0 | 0 | 27 |
+| 90d | 2026-09-27 | 0 | 29 | 0 | 0 | 0 | 30 |
+| last180d | 2026-06-29 | 3 | 53 | 0 | 4 | 0 | 64 |
+| 360d | 2025-12-31 | 5 | 70 | 0 | 8 | 0 | 89 |
+| last720d | 2025-01-05 | 6 | 106 | 0 | 18 | 0 | 128 |
 
 ## Release assets
 
@@ -76,15 +76,6 @@ Total: **8,813** lines of code across **42** files in the top 5 languages.
 | [convco-x86_64-unknown-linux-musl.tar.gz](https://github.com/convco/convco/releases/download/v0.7.2/convco-x86_64-unknown-linux-musl.tar.gz) | 2.6 MiB | `native/linux/x64/musl` |
 | [convco-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/convco/convco/releases/download/v0.7.2/convco-x86_64-unknown-linux-musl.tar.gz.sha256) | 111 B | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/convco). **8** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.7.2` | ✅ latest |
-| Nix unstable | `0.7.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `convco` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +85,4 @@ Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:20:32Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:46:30Z._
