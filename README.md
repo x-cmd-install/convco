@@ -48,12 +48,12 @@ Total: **8,813** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 10 | 0 | 0 | 0 | 10 |
-| last60d | 2026-11-01 | 0 | 27 | 0 | 0 | 0 | 25 |
-| 90d | 2026-10-02 | 0 | 28 | 0 | 0 | 0 | 29 |
-| last180d | 2026-07-04 | 3 | 53 | 0 | 3 | 0 | 60 |
-| 360d | 2026-01-05 | 5 | 71 | 0 | 8 | 0 | 90 |
-| last720d | 2025-01-10 | 6 | 104 | 0 | 17 | 0 | 124 |
+| 30d | 2026-12-02 | 0 | 10 | 0 | 0 | 0 | 10 |
+| last60d | 2026-11-02 | 0 | 24 | 0 | 0 | 0 | 25 |
+| 90d | 2026-10-03 | 0 | 28 | 0 | 0 | 0 | 29 |
+| last180d | 2026-07-05 | 3 | 53 | 0 | 3 | 0 | 60 |
+| 360d | 2026-01-06 | 5 | 71 | 0 | 8 | 0 | 90 |
+| last720d | 2025-01-11 | 6 | 104 | 0 | 17 | 0 | 124 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for convco lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:20Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:08:05Z._
